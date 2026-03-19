@@ -1,0 +1,19 @@
+{
+  "name": "psychometric-lambda",
+  "version": "0.0.1",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.676.0",
+    "@aws-sdk/lib-dynamodb": "^3.676.0",
+    "@aws-sdk/client-ses": "^3.676.0"
+  }
+}
+
+
+
+
+
+
+
+

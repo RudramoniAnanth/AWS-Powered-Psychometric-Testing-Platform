@@ -1,0 +1,29 @@
+# Dependencies
+node_modules
+lambda/node_modules
+
+# Build output
+dist
+dist-scripts
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Sensitive deployment info (contains credentials, passkeys, Lambda URLs)
+DEPLOY_NOTES.md
+dev/DEPLOY_NOTES.md
+
+# Test payloads with credentials
+test-payload.json
+
+# User data / PII
+dev/results.csv
+
+# Lambda deployment artifacts (compiled binaries)
+lambda/function.zip
+lambda-deployment.zip
+
+# OS / editor
+.DS_Store
+*.log
